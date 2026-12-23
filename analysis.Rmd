@@ -1,0 +1,23 @@
+---
+title: "Synthetic Monthly Sales Summary"
+author: "Shambhu"
+date: "2026-12-23"
+output: html_document
+---
+
+# Purpose
+This R Markdown document explains the workflow for summarizing a synthetic monthly sales dataset (`synthetic_monthly_sales.csv`) in R. It demonstrates clean documentation structure, code blocks, and reproducible reporting for BDA400 Assignment 1.
+
+# Inputs
+- **Dataset:** `synthetic_monthly_sales.csv` (synthetic data only; no real or personal data)
+- **Expected Columns:**
+  - `month` (character or date): Month of the sales record
+  - `region` (character): Sales region
+  - `revenue` (numeric): Total sales revenue in USD
+
+# Processing Steps
+
+## 1. Load Required Packages
+```{r setup, message=FALSE, warning=FALSE}
+library(dplyr)
+library(ggplot2)
